@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exhibit ideas for 2027, from Ope Oladipo</title>
+<meta name="description" content="Eight hands-on exhibits I could build for the Children's Discovery Museum of San Jose in 2027. Pick the ones your floor needs.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#35486e">
+<meta property="og:title" content="Eight exhibit ideas for 2027">
+<meta property="og:description" content="Hands-on exhibits I could build for the museum. Pick the ones your floor needs.">
+<meta property="og:image" content="https://oooseun.github.io/museum-exhibits/img/gearbox.jpg">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<main>
+
+<section class="field wall hero" aria-labelledby="t-hero">
+  <div class="hero-words">
+    <h1 id="t-hero">Help me pick our next exhibit</h1>
+    <p class="lead">I'm Ope Oladipo. I printed the flower puzzle in your Wonder Cabinet. Here are eight more hands-on exhibits I could build for the museum in 2027.</p>
+    <a class="btn" href="#ideas">See the eight ideas</a>
+  </div>
+  <figure class="hero-photo">
+    <img src="img/flower-full.jpg" width="923" height="1500" alt="The flower puzzle on the Wonder Cabinet wall: a yellow frame filled with orange petals, a brown center, a green stem and two blue leaves, above a purple planter.">
+    <figcaption>On your wall since June 2025. Designed by STEMMABLE, printed by me.</figcaption>
+  </figure>
+</section>
+
+<section class="field paper" aria-labelledby="t-proof">
+  <h2 id="t-proof">It broke twice. I fixed it twice.</h2>
+  <ol class="story">
+    <li>
+      <img src="img/flower-empty.jpg" width="1100" height="1081" loading="lazy" alt="The empty yellow flower frame on the wall, its loose pieces in the planter below.">
+      <h3>June 2025: on the wall</h3>
+      <p>Nine chunky pieces, held in place by magnets sealed inside. Kids pull them out and work out where each one goes.</p>
+    </li>
+    <li>
+      <img src="img/broken-petal.jpg" width="1100" height="1075" loading="lazy" alt="An orange petal with its round handle snapped off.">
+      <h3>Five days later: a handle snapped</h3>
+      <p>I thickened the base of the handles and had new pieces ready in two days. We stood on a test piece. It held.</p>
+    </li>
+    <li>
+      <img src="img/new-center.jpg" width="1100" height="780" loading="lazy" alt="Cutaway drawing of the new center piece: a solid handle with a wide curved base, and magnets sealed inside the body.">
+      <h3>November 2026: the center snapped</h3>
+      <p>I spotted it on a visit and sent new ones with a solid handle. Eight days after my email, the puzzle was whole again.</p>
+    </li>
+  </ol>
+  <p class="lead after">Everything below starts from that lesson: strong handles from day one, and spares in the box.</p>
+</section>
+
+<section class="field indigo" id="ideas" aria-labelledby="t-gearbox">
+  <div class="split top">
+    <h2 id="t-gearbox">A gearbox kids can drive</h2>
+    <p class="lead">One child cranks, another shifts. In 1st the big wheel crawls. In 4th the same cranking spins it five times faster.</p>
+  </div>
+  <div class="machine" id="machine">
+    <canvas id="gearbox" role="img" aria-label="Working model of the gearbox: a crank on the left turns four pairs of colored gears in a clear box, and a pinwheel turns on the right."></canvas>
+    <div class="dash">
+      <div class="shifter" role="group" aria-label="Pick a gear">
+        <button type="button" data-gear="0" aria-pressed="true"><b>1st</b><i style="--v:20%"></i></button>
+        <button type="button" data-gear="1" aria-pressed="false"><b>2nd</b><i style="--v:36%"></i></button>
+        <button type="button" data-gear="2" aria-pressed="false"><b>3rd</b><i style="--v:60%"></i></button>
+        <button type="button" data-gear="3" aria-pressed="false"><b>4th</b><i style="--v:100%"></i></button>
+      </div>
+      <p class="readout" id="readout" aria-live="polite">3 turns of the crank, 1 turn of the wheel. Slow, and easy on the arm.</p>
+      <button type="button" class="quiet" id="pause" aria-pressed="false">Pause</button>
+    </div>
+  </div>
+  <p class="hint">Try it: pick a gear, or drag the picture sideways to crank it yourself.</p>
+  <div class="split idea">
+    <img src="img/gearbox.jpg" width="1536" height="1024" loading="lazy" alt="Concept picture: the gearbox in a clear box on a birch table in a gallery, with a child turning the orange crank.">
+    <div>
+      <p>It works the way a manual car gearbox does. All four gear pairs stay meshed, and a sliding collar locks one pair at a time to the output shaft. Kids can see the collar move as they shift.</p>
+      <p>The clear box keeps fingers out of the gears, and the wheel gets a clear cover too. The shift lever sits outside, within reach of a second child. A slipping clutch in the crank gives way before a gear tooth does.</p>
+      <dl class="facts">
+        <div><dt>For ages</dt><dd>4 and up</dd></div>
+        <div><dt>Size</dt><dd>About 4 ft wide, on a table</dd></div>
+        <div><dt>Made from</dt><dd>Printed gears, steel shafts, clear polycarbonate, birch</dd></div>
+        <div><dt>Kids find out</dt><dd>How gears change speed and effort</dd></div>
+      </dl>
+      <button type="button" class="pick" data-id="gearbox" aria-pressed="false"></button>
+    </div>
+  </div>
+</section>
+
+<section class="field yellow" aria-labelledby="t-braille">
+  <div class="split top">
+    <h2 id="t-braille">Spell your name in Braille</h2>
+    <p class="lead">Turn an orange wheel and the letters roll by. Each letter shares a tile with its dots, so they always match. A child who reads by sight and a child who reads by touch can use it side by side.</p>
+  </div>
+  <div class="split idea">
+    <img src="img/braille.jpg" width="1536" height="1024" loading="lazy" alt="Concept picture: three rolling letter wheels set in a birch panel spell LEO in raised letters and large Braille dots.">
+    <div>
+      <label for="name">Type a name to see its dots</label>
+      <input id="name" type="text" value="Wonder" maxlength="10" autocomplete="off" spellcheck="false">
+      <div class="cells" id="cells" role="img" aria-label="Wonder in Braille"></div>
+      <p>The tiles ride on a loop inside the panel, so there is nothing to lose. The big dots are for learning. Real-size Braille goes under each window for fingers that already read it, and Braille readers try it before it goes up.</p>
+      <dl class="facts">
+        <div><dt>For ages</dt><dd>4 and up</dd></div>
+        <div><dt>Size</dt><dd>Six letters, about 4 ft wide, on the wall</dd></div>
+        <div><dt>Made from</dt><dd>Printed letter tiles, birch panel</dd></div>
+        <div><dt>Kids find out</dt><dd>That you can read with your fingers</dd></div>
+      </dl>
+      <button type="button" class="pick" data-id="braille" aria-pressed="false"></button>
+    </div>
+  </div>
+</section>
+
+<section class="field green" aria-labelledby="t-walls">
+  <div class="split top">
+    <h2 id="t-walls">Four wall puzzles</h2>
+    <p class="lead">All four work like the flower: big pieces, held up by magnets sealed inside.</p>
+  </div>
+  <div class="quad">
+    <article>
+      <img src="img/garden.jpg" width="1400" height="933" loading="lazy" alt="Concept picture: a child adds a bee to a magnetic garden wall of flowers and insects.">
+      <h3>Garden wall</h3>
+      <p>Bugs, bees and leaves that stick wherever kids put them. Every group leaves a different garden for the next one.</p>
+      <p class="line"><b>Ages 2 to 6.</b> Sorting, naming and storytelling.</p>
+      <button type="button" class="pick" data-id="garden" aria-pressed="false"></button>
+    </article>
+    <article>
+      <img src="img/creature.jpg" width="1400" height="933" loading="lazy" alt="Concept picture: a child puts a dinosaur head on a creature made of mixed body parts.">
+      <h3>Build a creature</h3>
+      <p>Swap the heads, bodies and legs. Dinosaur head, penguin belly, tiger feet, and then a name for it.</p>
+      <p class="line"><b>Ages 2 to 7.</b> Animal parts and silly combinations.</p>
+      <button type="button" class="pick" data-id="creature" aria-pressed="false"></button>
+    </article>
+    <article>
+      <img src="img/tangram.jpg" width="1113" height="1024" loading="lazy" alt="Concept picture: a child builds a fox from seven large colored tangram pieces.">
+      <h3>Giant tangram</h3>
+      <p>Seven pieces make a fox, a bird, a house or something new. The pieces are cut from solid plastic, so they can take a drop.</p>
+      <p class="line"><b>Ages 4 to 10.</b> Shapes, angles and planning ahead.</p>
+      <button type="button" class="pick" data-id="tangram" aria-pressed="false"></button>
+    </article>
+    <article>
+      <img src="img/shadow.jpg" width="1400" height="933" loading="lazy" alt="Concept picture: hands match a red house shape to its shadow on a board.">
+      <h3>Shadow match</h3>
+      <p>Find the solid shape that made each shadow. The shapes can change with the season or your current theme.</p>
+      <p class="line"><b>Ages 2 to 5.</b> Looking closely and matching.</p>
+      <button type="button" class="pick" data-id="shadow" aria-pressed="false"></button>
+    </article>
+  </div>
+</section>
+
+<section class="field orange" aria-labelledby="t-build">
+  <div class="split top">
+    <h2 id="t-build">Two to build and test</h2>
+    <p class="lead">Table exhibits for kids who want to put things together and see what happens.</p>
+  </div>
+  <div class="quad two">
+    <article>
+      <img src="img/bridge.jpg" width="1400" height="933" loading="lazy" alt="Concept picture: hands clip colored beams into a bridge with a weight hanging below it.">
+      <h3>Bridge builder</h3>
+      <p>Clip big beams into a bridge, lower the built-in weight and see if it holds. Then try again with fewer pieces.</p>
+      <p class="line"><b>Ages 5 to 10.</b> Why triangles are strong.</p>
+      <button type="button" class="pick" data-id="bridge" aria-pressed="false"></button>
+    </article>
+    <article>
+      <img src="img/bolts.jpg" width="1400" height="933" loading="lazy" alt="Concept picture: hands turn a large yellow nut down a yellow bolt.">
+      <h3>Giant nuts and bolts</h3>
+      <p>Find the nut that fits each bolt and spin it all the way down. Big enough to need two hands.</p>
+      <p class="line"><b>Ages 2 to 6.</b> Twisting, matching and patience.</p>
+      <button type="button" class="pick" data-id="bolts" aria-pressed="false"></button>
+    </article>
+  </div>
+</section>
+
+<section class="field paper" aria-labelledby="t-how">
+  <h2 id="t-how">How we'd get it on the floor</h2>
+  <div class="how">
+    <ol class="steps">
+      <li><h3>You pick</h3><p>Tell me your favorites below.</p></li>
+      <li><h3>I come and measure</h3><p>We agree on the spot, the size, the cost and the date before I build.</p></li>
+      <li><h3>Your team tries to break it</h3><p>You get one working part first. Whatever fails, I redesign before kids touch it.</p></li>
+      <li><h3>I build the real one</h3><p>Your team checks it and it goes up.</p></li>
+    </ol>
+    <div class="kit">
+      <h3>Every exhibit comes with</h3>
+      <ul>
+        <li>Spares of the parts kids handle most</li>
+        <li>Any magnets sealed inside the plastic</li>
+        <li>No loose part small enough to choke on</li>
+        <li>Round edges and surfaces you can wipe down</li>
+        <li>Parts your team can swap without me</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="field wall" id="pick" aria-labelledby="t-pick">
+  <div class="picker">
+    <div class="ask">
+      <h2 id="t-pick">Fill in the flower</h2>
+      <p class="lead">Each piece is an idea. Tap your favorite first, then the next.</p>
+    </div>
+    <div class="flower-box" id="flower"></div>
+    <div class="form">
+      <div class="chips" id="chips" role="group" aria-label="Exhibit ideas"></div>
+      <label for="note">Anything else? A broken part, a bare wall, an idea of your own</label>
+      <textarea id="note" rows="3"></textarea>
+      <div class="send">
+        <a class="btn" id="send" href="mailto:?subject=Exhibit%20picks%20for%202027">Email my picks</a>
+        <button type="button" class="quiet" id="copy">Copy them instead</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </div>
+  </div>
+  <footer>The flower and broken petal photos are real, with names taken off the planter. Pictures of the eight ideas are concepts, and sizes and ages are my starting guesses.</footer>
+</section>
+
+</main>
+<a class="tray" id="tray" href="#pick" hidden><span id="tray-flower"></span><b id="tray-text"></b><span class="go">Send my picks</span></a>
+<script type="module" src="app.js"></script>
+</body>
+</html>
